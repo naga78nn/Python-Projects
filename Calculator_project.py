@@ -16,4 +16,4 @@ elif operator == '*':
 elif operator == '/':
     print(f'Division of num1 and num2 is : {num1/num2}') 
 else:
-    pront('Invalid Operator')
+    print('Invalid Operator')
